@@ -1,0 +1,48 @@
+{
+  "mask_overlay": "D:\\PythonWorkspace\\Robo\\output\\-33.917297_151.233465\\zoom23_1024x1024\\mask_overlay.png",
+  "count": 4,
+  "latitude": -33.917297,
+  "hemisphere": "south",
+  "unique_azimuth_deg": [
+    4.58,
+    14.01
+  ],
+  "detections": [
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 101.0,
+      "y": 184.0,
+      "width": 202.0,
+      "height": 368.0,
+      "azimuth_deg": 5.158012938009165
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9296875,
+      "x": 756.5,
+      "y": 241.0,
+      "width": 391.0,
+      "height": 482.0,
+      "azimuth_deg": 14.010022671893225
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.921875,
+      "x": 385.0,
+      "y": 212.0,
+      "width": 382.0,
+      "height": 424.0,
+      "azimuth_deg": 16.724788242731762
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.84765625,
+      "x": 986.5,
+      "y": 273.5,
+      "width": 75.0,
+      "height": 471.0,
+      "azimuth_deg": 4.584806554664738
+    }
+  ]
+}

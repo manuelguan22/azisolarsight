@@ -1,0 +1,138 @@
+[
+  {
+    "predictions": {
+      "image": {
+        "width": 1024,
+        "height": 1024
+      },
+      "predictions": [
+        {
+          "width": 24.0,
+          "height": 29.0,
+          "x": 603.0,
+          "y": 460.5,
+          "confidence": 0.62890625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "6c4d160a-5924-4e99-970e-e1a29bb359a5",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "a^_b03eo09F;M1O2O0000001O000000001O0000000010N101N1N4HTbh<"
+          }
+        },
+        {
+          "width": 94.0,
+          "height": 78.0,
+          "x": 794.0,
+          "y": 983.0,
+          "confidence": 0.66796875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "05ceea09-5b5e-4b00-9021-d4bdade173e3",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "Wo[g0;_o07K4H9E:L4M3J7K4N2M3N2N3O0O100000001O000001O01O0000000001O01O0000000000000001O01O00001O010O01O000000010O0000000000000001O0001O00001O0000001O0O10000000001O000000001O0O100H9H7M3J6J7I6I7K6KVRf5"
+          }
+        },
+        {
+          "width": 49.0,
+          "height": 41.0,
+          "x": 124.5,
+          "y": 478.5,
+          "confidence": 0.62109375,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "04b27b86-637b-48c5-aa92-05672179e81c",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "g^T3d0Wo06I7N100O10001O0000001O0000000000001O000000010O0000000000010O0000000010O00000O10001N1N2O1O2K4J9DgaZk0"
+          }
+        },
+        {
+          "width": 39.0,
+          "height": 60.0,
+          "x": 402.5,
+          "y": 478.0,
+          "confidence": 0.640625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "27b12fe1-f0ef-4614-9b84-45e61fc699d0",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "a_o;8bo08F8L4I8G8J6L4M3N200000O011N100O101N1O2O1N2N2N2N2N2N2N2N2N3M2O1O2M3M3N2M2M4LWaib0"
+          }
+        },
+        {
+          "width": 36.0,
+          "height": 58.0,
+          "x": 606.0,
+          "y": 515.0,
+          "confidence": 0.6640625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "568757b2-d98d-4137-bb8b-8197314ca10d",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "l_\\b08fo04M3M2N2O1N3M3N2M3M3N2M3L4M3N0O2N2M3N1O1O1O10000O10O1O1N2O1M4G8K5J7D<Hn`_<"
+          }
+        },
+        {
+          "width": 52.0,
+          "height": 44.0,
+          "x": 145.0,
+          "y": 358.0,
+          "confidence": 0.625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "feb07c51-5ec0-4001-94bf-cb02618e472b",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "\\[g34\\o0c0F8M3N1O1O2O000000000000001O00000010O0000000001O00000001O01O000001O01O00001O0001O000O2L3L4J7K4L5K5L5LXedj0"
+          }
+        },
+        {
+          "width": 24.0,
+          "height": 29.0,
+          "x": 414.0,
+          "y": 427.5,
+          "confidence": 0.66015625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "74a98e04-35db-4149-b902-4267cd9bf78e",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "\\]b<9_o0:K4M2O1O2O00000000001O0001O0000001N100O2L3K6IUceb0"
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "mask_overlay": "d:\\PythonWorkspace\\Robo\\output\\-33.917297_151.233465\\zoom21_1024x1024_conf0.6\\mask_overlay.png",
+  "count": 19,
+  "latitude": -33.917297,
+  "hemisphere": "south",
+  "unique_azimuth_deg": [
+    1.4,
+    8.4,
+    15.38,
+    60.27,
+    317.37
+  ],
+  "detections": [
+    {
+      "class": "solar panel",
+      "confidence": 0.90625,
+      "x": 693.5,
+      "y": 272.5,
+      "width": 93.0,
+      "height": 109.0,
+      "azimuth_deg": 9.141037088898898
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 765.0,
+      "y": 417.5,
+      "width": 100.0,
+      "height": 153.0,
+      "azimuth_deg": 15.379701012167587
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.890625,
+      "x": 887.0,
+      "y": 523.5,
+      "width": 134.0,
+      "height": 225.0,
+      "azimuth_deg": 9.865068248495405
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 399.0,
+      "y": 357.5,
+      "width": 88.0,
+      "height": 157.0,
+      "azimuth_deg": 359.61983168991424
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 119.0,
+      "y": 175.0,
+      "width": 94.0,
+      "height": 110.0,
+      "azimuth_deg": 9.109475612135071
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.92578125,
+      "x": 483.0,
+      "y": 373.0,
+      "width": 100.0,
+      "height": 158.0,
+      "azimuth_deg": 9.475862458006006
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.71875,
+      "x": 72.0,
+      "y": 434.5,
+      "width": 144.0,
+      "height": 115.0,
+      "azimuth_deg": 60.27141108341554
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 318.5,
+      "y": 208.5,
+      "width": 93.0,
+      "height": 109.0,
+      "azimuth_deg": 9.682324927361634
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.91796875,
+      "x": 295.5,
+      "y": 341.0,
+      "width": 101.0,
+      "height": 158.0,
+      "azimuth_deg": 9.20889977400742
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.91015625,
+      "x": 205.5,
+      "y": 325.0,
+      "width": 95.0,
+      "height": 158.0,
+      "azimuth_deg": 1.3960348704330983
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.91015625,
+      "x": 224.5,
+      "y": 193.0,
+      "width": 93.0,
+      "height": 110.0,
+      "azimuth_deg": 9.510554395156731
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.8046875,
+      "x": 84.0,
+      "y": 327.0,
+      "width": 132.0,
+      "height": 126.0,
+      "azimuth_deg": 317.3702360432742
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.91015625,
+      "x": 787.0,
+      "y": 287.0,
+      "width": 92.0,
+      "height": 110.0,
+      "azimuth_deg": 8.399965021584634
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 415.0,
+      "y": 225.0,
+      "width": 94.0,
+      "height": 108.0,
+      "azimuth_deg": 10.759188850454066
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.91015625,
+      "x": 876.5,
+      "y": 302.5,
+      "width": 93.0,
+      "height": 109.0,
+      "azimuth_deg": 9.23502328751509
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.92578125,
+      "x": 575.0,
+      "y": 388.0,
+      "width": 102.0,
+      "height": 156.0,
+      "azimuth_deg": 10.021486665046496
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 597.0,
+      "y": 255.5,
+      "width": 94.0,
+      "height": 109.0,
+      "azimuth_deg": 9.960722522796402
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.921875,
+      "x": 671.5,
+      "y": 403.5,
+      "width": 101.0,
+      "height": 159.0,
+      "azimuth_deg": 9.257422898749056
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9140625,
+      "x": 505.5,
+      "y": 240.5,
+      "width": 93.0,
+      "height": 109.0,
+      "azimuth_deg": 8.871273238791161
+    }
+  ]
+}

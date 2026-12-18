@@ -1,0 +1,19 @@
+[
+ {
+  "id": "246_119_292_150_c0.15_9bb21a32f3",
+  "box": [
+   246,
+   119,
+   292,
+   150
+  ],
+  "confidence": 0.15,
+  "magnify": 3.0,
+  "tiles": 1,
+  "n_raw": 0,
+  "conf_min": null,
+  "conf_max": null,
+  "polys": [],
+  "time": "2026-11-15T21:21:09"
+ }
+]

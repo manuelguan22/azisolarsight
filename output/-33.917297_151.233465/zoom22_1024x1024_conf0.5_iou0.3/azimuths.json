@@ -1,0 +1,124 @@
+{
+  "mask_overlay": "D:\\PythonWorkspace\\Robo\\output\\-33.917297_151.233465\\zoom22_1024x1024_conf0.5_iou0.3\\mask_overlay.png",
+  "count": 12,
+  "latitude": -33.917297,
+  "hemisphere": "south",
+  "unique_azimuth_deg": [
+    3.68,
+    9.09,
+    32.98,
+    77.9,
+    89.4,
+    272.05
+  ],
+  "detections": [
+    {
+      "class": "solar panel",
+      "confidence": 0.9453125,
+      "x": 682.0,
+      "y": 91.0,
+      "width": 186.0,
+      "height": 182.0,
+      "azimuth_deg": 32.9828640865072
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.94921875,
+      "x": 832.0,
+      "y": 375.5,
+      "width": 200.0,
+      "height": 307.0,
+      "azimuth_deg": 9.085940615862484
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.91796875,
+      "x": 972.0,
+      "y": 403.0,
+      "width": 104.0,
+      "height": 298.0,
+      "azimuth_deg": 4.108435175083173
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9375,
+      "x": 312.0,
+      "y": 61.0,
+      "width": 176.0,
+      "height": 122.0,
+      "azimuth_deg": 89.39628375315893
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.92578125,
+      "x": 113.5,
+      "y": 46.0,
+      "width": 173.0,
+      "height": 92.0,
+      "azimuth_deg": 272.0469255410252
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.94921875,
+      "x": 285.5,
+      "y": 286.5,
+      "width": 177.0,
+      "height": 309.0,
+      "azimuth_deg": 359.2971464654895
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.94921875,
+      "x": 89.5,
+      "y": 256.5,
+      "width": 179.0,
+      "height": 309.0,
+      "azimuth_deg": 5.489874790367949
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.9453125,
+      "x": 875.0,
+      "y": 109.0,
+      "width": 186.0,
+      "height": 212.0,
+      "azimuth_deg": 8.091852774722327
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.95703125,
+      "x": 638.0,
+      "y": 344.5,
+      "width": 202.0,
+      "height": 309.0,
+      "azimuth_deg": 9.543169458688993
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.87890625,
+      "x": 998.0,
+      "y": 131.5,
+      "width": 52.0,
+      "height": 197.0,
+      "azimuth_deg": 3.680286948513455
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.95703125,
+      "x": 454.5,
+      "y": 315.0,
+      "width": 199.0,
+      "height": 306.0,
+      "azimuth_deg": 9.518718488421825
+    },
+    {
+      "class": "solar panel",
+      "confidence": 0.94140625,
+      "x": 495.5,
+      "y": 75.5,
+      "width": 181.0,
+      "height": 151.0,
+      "azimuth_deg": 77.89955020333345
+    }
+  ]
+}

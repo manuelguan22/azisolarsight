@@ -1,0 +1,480 @@
+[
+  {
+    "predictions": {
+      "image": {
+        "width": 1024,
+        "height": 1024
+      },
+      "predictions": [
+        {
+          "width": 69.0,
+          "height": 37.0,
+          "x": 89.5,
+          "y": 62.5,
+          "confidence": 0.78125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "4a88fe79-6a5f-468d-b1a6-0716afba9920",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "mQg19_o08I8N100O10001O0000001O0001O0001O000001O01O0000001O01O00000001O000001O0001O000000010O0001O01O00000001O000010O00000001O000O100O2O0N3J6K6G]nSl0"
+          }
+        },
+        {
+          "width": 50.0,
+          "height": 77.0,
+          "x": 639.0,
+          "y": 463.5,
+          "confidence": 0.875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "7e1382c3-9bb3-4c34-8b75-1af830c1271c",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "U_Vc0<^o07I7J6K4H8I7K6J5H8N2O1O1O101N1000000001O00000O100N2N2O1M3N2O101N1000001N101O0O2N1O1N2L4J6L5H7I8H:BhbW;"
+          }
+        },
+        {
+          "width": 45.0,
+          "height": 55.0,
+          "x": 649.5,
+          "y": 399.5,
+          "confidence": 0.87890625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "e07363ac-f4c2-411d-a990-4c123a28536e",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "f\\cc0?Zo08H7J7J5L4M3O100O10000000001O000001O01O0000000010O0000000001O0001O00000O2O0N2O1M4G8H9J6H\\do:"
+          }
+        },
+        {
+          "width": 56.0,
+          "height": 35.0,
+          "x": 28.0,
+          "y": 51.5,
+          "confidence": 0.7421875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "8209af21-4795-4a6a-af4c-0e980109f445",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "R1l0To0001O00001O01O00001O01O000000000010O0000001O00010O0000000000000001O01O000000010O0000000000001O00000O2O0N3K4K6IinWn0"
+          }
+        },
+        {
+          "width": 48.0,
+          "height": 56.0,
+          "x": 315.0,
+          "y": 343.0,
+          "confidence": 0.875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "094e8262-6fcc-4768-9fdc-95d0a07e5a49",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "W[S94fo08H7G8K5I7L4L4N3N10000O1000000010O000001O01O000001O00000001O0000010O001O00000O1O1O2J5K5K6J6H9HQf\\e0"
+          }
+        },
+        {
+          "width": 97.0,
+          "height": 48.0,
+          "x": 173.5,
+          "y": 36.0,
+          "confidence": 0.65234375,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "bed6f0b8-c457-482d-b3c6-783e1af45774",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "iPm33ko0`0^O6L3L4N100O100010O0000000001O000000001O000001O00000001O0000000001O0001O0001O01O0001O01O00000001O000000000010O0000010O01O0001O000001O0001O0001O0001O0000010O000001O001O4M2M001O001O0000001N1O2CWoQi0"
+          }
+        },
+        {
+          "width": 52.0,
+          "height": 79.0,
+          "x": 404.0,
+          "y": 425.5,
+          "confidence": 0.875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "7fd375f9-3aa4-49db-a14a-8a438032aecb",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "T^j;5do09I6I7H7K5H8J7J5I7K5M3O101N10000000010O00000000010O0000000001O00000000001O00000O1M4K4K5K5I7J6K6C<I7J8Hlcab0"
+          }
+        },
+        {
+          "width": 69.0,
+          "height": 114.0,
+          "x": 699.5,
+          "y": 517.0,
+          "confidence": 0.8046875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "cf5e0ad7-bcbf-471d-8b0b-874aee0bd02c",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "S`id07do08I5J5N3M201N1O101O0O10001O1O9F4M3M2M4K4L5L3M3M2O3L5L1N3M2N1O1N3M2N2O1O1O101N1O1N2N2N2O1O100O100000O1O1N2J6J7J5J6G:K4N2H8G:J5I7K6I6J7I8FeaQ9"
+          }
+        },
+        {
+          "width": 43.0,
+          "height": 67.0,
+          "x": 276.5,
+          "y": 33.5,
+          "confidence": 0.79296875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "de6978c9-5cd3-431a-85d9-3a499aa0d58c",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "aQo7<]o09F8K5J7J5L4L4J6L401O000000001O00000000001O000000000000O100O1O1O1K5J6L4I7J6K5I7L4K7JRPff0"
+          }
+        },
+        {
+          "width": 46.0,
+          "height": 39.0,
+          "x": 94.0,
+          "y": 22.5,
+          "confidence": 0.6875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "3c8a7f84-afd1-413d-b2f3-8bfc6f14cc68",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "jPW28do05K5G8M3N2O2N1000001O000000001O000001O000001O00000001O01O01O00000001O0001O000O1O2M2I8L4M3DPP[l0"
+          }
+        },
+        {
+          "width": 48.0,
+          "height": 80.0,
+          "x": 359.0,
+          "y": 418.0,
+          "confidence": 0.86328125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "67e84a29-281a-4890-92bd-856896b73b22",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "Y]_:9_o0:G7I8F:K4L5J6M3O1N3N2N1O1O001O001O00010O001O2N1O1O1O00010O0001O000O100O1L5G8J6L4K6I6L4J7J6K4HWdPd0"
+          }
+        },
+        {
+          "width": 50.0,
+          "height": 80.0,
+          "x": 544.0,
+          "y": 449.0,
+          "confidence": 0.88671875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "b171075b-fd28-407d-9ac2-170f672fe1eb",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "h^W`0:^o09K5I6G9K6J5H8H8M3M4M2N20000000001O00000000010O00000001O0001O000001O0O10001M2M3K5I8J5K5L5K4J6F;J7FVcV>"
+          }
+        },
+        {
+          "width": 75.0,
+          "height": 116.0,
+          "x": 293.5,
+          "y": 445.0,
+          "confidence": 0.77734375,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "2ce488a8-8e2a-4bee-a524-e1de3f694ec0",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "W_P8<\\o09K4K5I8H7K5J6F:K5K5J7I6K5I7G9N2N201N10O100O1O1N2N2N2O101O0000000000001O000O2O1N1O2N3M5K2N3L2O2N2N2N2N2N2M3N3L3N4M2M3N2N1O2N2M6K2N1O0O1O2O0M4L4K4F<I_bde0"
+          }
+        },
+        {
+          "width": 48.0,
+          "height": 55.0,
+          "x": 415.0,
+          "y": 359.5,
+          "confidence": 0.8671875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "3eba7aad-4344-4dae-88c3-abfedb120d76",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "i[W<2do0<K4J6H7I7L4K6M2O1O10000000001O0000010O0000000001O000000010O0000001O00001O0O1O1N2N2K5K5L5J6H:DceXb0"
+          }
+        },
+        {
+          "width": 69.0,
+          "height": 37.0,
+          "x": 155.5,
+          "y": 74.5,
+          "confidence": 0.70703125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "1d103d44-86ce-4f2c-9e12-ad371a15f61c",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "^Ri32ho07K5H7L5O0O101O0000000000001O01O0000010O0000000001O0000000010O0000001O00102M3M1O0010O0000010O0001O0001O01O000001O00000000000001N100O2M4IimQj0"
+          }
+        },
+        {
+          "width": 76.0,
+          "height": 39.0,
+          "x": 228.0,
+          "y": 86.5,
+          "confidence": 0.7421875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "d314eac3-5e56-46b6-9583-16961f7c4f79",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "iRn52go09G8L3O2M2O1000000O101O0001O01O000000010O0001O000001O000001O000001O01O000001O0000010O00000001O00010O001O100O2N2O0O001O00010O00001O0000000000001N1O2M3MYmeg0"
+          }
+        },
+        {
+          "width": 46.0,
+          "height": 55.0,
+          "x": 603.0,
+          "y": 391.5,
+          "confidence": 0.8828125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "f98176fd-a7f6-4d68-bbe0-6e30e9b199c9",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "c\\Tb0:_o08J6F9H8L4N3M2O1000000O11O000000000000010O000000000001O01O000000010O00000O1O1N2L4L5J5K6I7Egd]<"
+          }
+        },
+        {
+          "width": 44.0,
+          "height": 78.0,
+          "x": 456.0,
+          "y": 434.0,
+          "confidence": 0.86328125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "be080d5a-19ed-442a-bd78-6c27ca1366c8",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "R]b=9^o0;J4L5K4O1O101lQOYOml0g0kROBTm0>eROI[m09_ROL`m0Z101O000000000000001O0001O0000000000001O000O1N3L3K5K5J7D;K5J6L5G:HdcQa0"
+          }
+        },
+        {
+          "width": 50.0,
+          "height": 80.0,
+          "x": 498.0,
+          "y": 442.0,
+          "confidence": 0.8828125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "7890dd65-cbc9-4f70-aa2c-1919878fb73b",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "`^i>;_o07J5L4I7G:J5L4H8J6M4L3O1O101O0001O000000010O0000001O01O00001O000001O0000000N2N2J6J7I6K5K5I8I6L5J6G^cd?"
+          }
+        },
+        {
+          "width": 73.0,
+          "height": 35.0,
+          "x": 36.5,
+          "y": 17.5,
+          "confidence": 0.69140625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "02978b8d-2aed-443a-be4a-9606cba10ce5",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "0h0Xo0001O000000001O0000001O0000000000001O000000001O000000000000001O0000001O0000000000000000001O0000000000001O00001O00000000001O00000000O1O1N2N4K4J7BWPgm0"
+          }
+        },
+        {
+          "width": 46.0,
+          "height": 54.0,
+          "x": 509.0,
+          "y": 375.0,
+          "confidence": 0.87109375,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "5faa89ef-53d1-4746-b2d9-98dd8ae1b3c9",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "Q\\V?<\\o09F9K5J7J5N2O100O10001O0000000010O0000000000001O0000001O000010O00000001O0O100N2K5K6I6I8H8IRe[?"
+          }
+        },
+        {
+          "width": 52.0,
+          "height": 79.0,
+          "x": 592.0,
+          "y": 457.5,
+          "confidence": 0.87890625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "3ba10ea7-30bc-400a-912f-324103ead5a2",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "U_fa02jo07G7I6H9I6K6I6K5L4J6K5M4N1O1O1000001O00000000010O000000001O000001O0000000000001N1L5I6L4K5J6J6J7G8H9G<Fjbe<"
+          }
+        },
+        {
+          "width": 48.0,
+          "height": 56.0,
+          "x": 555.0,
+          "y": 384.0,
+          "confidence": 0.87890625,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "708667f4-bfaa-492b-bed8-9598f63184bd",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "b\\c`02eo0:H8I6J6H8J6N3N1O1000001O000000001O000001O0001O00000010O0000010O00000O2O0O1O1O1N3K4K5J6J7J6K5Gldl="
+          }
+        },
+        {
+          "width": 46.0,
+          "height": 56.0,
+          "x": 463.0,
+          "y": 368.0,
+          "confidence": 0.86328125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "78cde4f9-f6f0-4c88-99a3-a0a50b438b08",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "m[h=7ao0:G7L5I6I7M3N2N2O101O000O110O000000000010O0000000000000001O01O0000010N1000001L3L4M3L5H8G:GZei`0"
+          }
+        },
+        {
+          "width": 47.0,
+          "height": 55.0,
+          "x": 694.5,
+          "y": 407.5,
+          "confidence": 0.8828125,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "da630a61-6611-4c86-be3c-e2d3741f1b66",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "T]od07ao09I7K4J6J7J5N2N200O2O000000001O000001O01O00000000001O000000000010O00001O00000N2M3K6J5J6K6J6ITda9"
+          }
+        },
+        {
+          "width": 47.0,
+          "height": 56.0,
+          "x": 368.5,
+          "y": 352.0,
+          "confidence": 0.8671875,
+          "class_id": 0,
+          "class": "solar panel",
+          "detection_id": "42bdd305-faeb-4aeb-b56e-ab53ab0fd00c",
+          "parent_id": "image",
+          "rle_mask": {
+            "size": [
+              1024,
+              1024
+            ],
+            "counts": "Y[i:<]o08J5I7F:L4O2N1O10001N100001O000000010O000000000001O000010O00000001O0001O0O100N2M4J5J7K4K6G;Hgegc0"
+          }
+        }
+      ]
+    }
+  }
+]

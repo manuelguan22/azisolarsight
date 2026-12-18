@@ -1,0 +1,46 @@
+# ---- secrets: never commit ----
+api——do not delete
+.env
+.env.*
+*.key
+
+# ---- environments / caches / editor ----
+.venv/
+.venv-macos/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+.vscode/
+
+# ---- licensed Nearmap imagery and anything that shows it ----
+data/nearmap_cache/
+data/sites/*.png
+data/sites/previews/
+data/sites/all_arrays.geojson
+data/sites_commercial_pre_refine/
+output/res_context/
+output/refine_review/
+output/benchmark_tiled/tiles/
+output/resolution/images/
+**/map_input.png
+**/mask_overlay.png
+**/overlay.png
+**/visualization_*.jpg
+**/visualization_*.png
+tyree.png
+Thesis report writing/figures/fig_example_*.png
+Thesis report writing/figures/extra/*.png
+
+# ---- thesis report: whole folder kept local only (not open-sourced) ----
+Thesis report writing/
+
+# ---- report documents: school templates, other theses, the thesis itself (not code) ----
+Thesis report writing/*.docx
+Thesis report writing/*.pdf
+Thesis report writing/*alias
+Thesis report writing/Previous thesis/
+Thesis report writing/Final report templates for Latex (1)/
+Thesis report writing/figures/crest.png
+~$*

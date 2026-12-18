@@ -1,0 +1,10 @@
+workflow,stations,not_cached,station_hit,array_recall_50,pixel_precision,pixel_recall,pixel_IoU
+sam3,58,0,0.931,0.677,0.987,0.817,0.808
+sam3_obb,58,0,0.931,0.677,0.941,0.845,0.802
+u_aerial_sam2,58,0,0.983,0.747,0.976,0.703,0.691
+u_pvarray_sam2,58,0,0.931,0.371,0.941,0.655,0.629
+u_pvarray_raw,58,0,0.931,0.396,0.849,0.682,0.608
+florence2_sam2,58,0,1.0,0.933,0.481,0.902,0.457
+u_nyxdet_sam2,58,0,0.862,0.29,0.96,0.34,0.335
+u_extraction_sam2,58,0,0.948,0.177,0.384,0.149,0.121
+u_extraction_raw,58,0,0.931,0.1,0.265,0.089,0.071

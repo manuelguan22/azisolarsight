@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f5ef">
+  <title>Solar Field | Orientation Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Solar Field home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>SOLAR FIELD<small>ORIENTATION LAB</small></span>
+      </a>
+
+      <div class="side-kicker">NEW ANALYSIS <span>01</span></div>
+      <div class="source-switch" role="tablist" aria-label="Image source">
+        <button class="source-tab active" type="button" data-source="upload" role="tab" aria-selected="true">Image upload</button>
+        <button class="source-tab" type="button" data-source="map" role="tab" aria-selected="false">Map capture</button>
+      </div>
+
+      <form id="analysis-form" enctype="multipart/form-data">
+        <input type="hidden" name="source" id="source-value" value="upload">
+        <section id="upload-fields" class="source-fields">
+          <label class="field-label" for="image-file">Site image</label>
+          <label class="dropzone" for="image-file" id="dropzone">
+            <input id="image-file" name="image" type="file" accept="image/png,image/jpeg,image/webp">
+            <span class="drop-icon">+</span>
+            <strong id="file-title">Choose aerial image</strong>
+            <small id="file-meta">PNG, JPG or WebP · max 24 MB</small>
+          </label>
+          <label class="field-label compact-label" for="image-latitude">Site latitude <span>optional</span></label>
+          <input class="text-input" id="image-latitude" name="latitude" type="number" min="-90" max="90" step="any" placeholder="e.g. -33.87">
+          <p class="field-note">Helps resolve the 180° panel-facing ambiguity.</p>
+        </section>
+
+        <section id="map-fields" class="source-fields" hidden>
+          <div class="field-grid">
+            <label><span class="field-label">Latitude</span><input class="text-input" name="latitude" type="number" min="-90" max="90" step="any" placeholder="-33.87"></label>
+            <label><span class="field-label">Longitude</span><input class="text-input" name="longitude" type="number" min="-180" max="180" step="any" placeholder="151.21"></label>
+          </div>
+          <label class="field-label" for="map-provider">Imagery provider</label>
+          <select class="text-input" id="map-provider" name="map_provider">
+            <option value="nearmap">Nearmap</option>
+            <option value="amap">Amap / Gaode</option>
+          </select>
+          <div class="field-grid compact-grid">
+            <label><span class="field-label">Zoom</span><input class="text-input" name="zoom" type="number" min="1" max="23" value="20"></label>
+            <label><span class="field-label">Image size</span><select class="text-input" name="width"><option value="1024">1024 px</option><option value="768">768 px</option><option value="512">512 px</option></select></label>
+          </div>
+          <label class="field-label" for="map-date">Imagery date <span>optional</span></label>
+          <input class="text-input" id="map-date" name="date" type="text" placeholder="YYYY-MM-DD">
+          <p class="field-note">Map credentials are read from the server environment; this form never asks for or sends your API key.</p>
+        </section>
+
+        <div class="rule"></div>
+        <div class="section-label">DETECTION</div>
+        <label class="range-label" for="confidence"><span>Confidence threshold</span><output id="confidence-value">0.50</output></label>
+        <input class="range-input" id="confidence" name="confidence" type="range" min="0.1" max="0.95" step="0.05" value="0.5">
+        <div class="range-ends"><span>More detections</span><span>Higher certainty</span></div>
+        <div class="field-grid compact-grid advanced-grid">
+          <label><span class="field-label">IoU</span><input class="text-input" name="iou" type="number" min="0" max="1" step="0.05" value="0.30"></label>
+          <label><span class="field-label">Max panels</span><input class="text-input" name="max_detections" type="number" min="1" max="5000" value="1000"></label>
+        </div>
+
+        <div class="rule"></div>
+        <div class="section-label">ORIENTATION MODEL</div>
+        <label class="field-label" for="reference-azimuth">Reference azimuth <span>for error</span></label>
+        <div class="input-unit"><input class="text-input" id="reference-azimuth" name="reference_azimuth" type="number" min="0" max="360" step="1" placeholder="Not set"><span>°</span></div>
+        <label class="range-label tolerance-label" for="orientation-tolerance"><span>Layout grouping tolerance</span><output id="tolerance-value">12°</output></label>
+        <input class="range-input" id="orientation-tolerance" name="orientation_tolerance" type="range" min="2" max="45" step="1" value="12">
+
+        <div class="rule"></div>
+        <div class="section-label">ESTIMATE ASSUMPTIONS</div>
+        <div class="field-grid compact-grid">
+          <label><span class="field-label">Module power</span><span class="input-unit"><input class="text-input energy-input" id="module-power" type="number" min="0.1" max="2" step="0.01" value="0.42"><span>kW</span></span></label>
+          <label><span class="field-label">Annual yield</span><span class="input-unit"><input class="text-input energy-input" id="specific-yield" type="number" min="500" max="3000" step="25" value="1500"><span>kWh/kWp</span></span></label>
+        </div>
+        <label class="range-label tolerance-label" for="azimuth-loss"><span>Maximum azimuth loss</span><output id="loss-value">20%</output></label>
+        <input class="range-input energy-input" id="azimuth-loss" type="range" min="0" max="50" step="1" value="20">
+
+        <div class="rule"></div>
+        <p class="field-note privacy-note">Roboflow and map API keys must be configured in the server environment. They are not included in browser requests or saved in analysis results.</p>
+
+        <button class="run-button" id="run-button" type="submit"><span>Run site analysis</span><b>↗</b></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <footer class="side-footer"><span class="live-dot"></span>LOCAL PROCESSING SERVER <span>v1.0</span></footer>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topline">
+        <div class="breadcrumb">FIELD INTELLIGENCE <span>/</span> ORIENTATION ANALYSIS</div>
+        <div class="topline-right"><span class="privacy-badge">PRIVATE WORKSPACE</span><span class="avatar">SF</span></div>
+      </header>
+      <div class="page-heading">
+        <div><p class="eyebrow">SOLAR ARRAY SURVEY <span id="report-date"></span></p><h1>Orientation <em>report</em></h1></div>
+        <div class="heading-actions"><button class="example-button" id="load-example" type="button">Open saved example ↗</button><a id="raw-link" class="download-link" href="#" hidden>Download raw JSON <span>↓</span></a></div>
+      </div>
+
+      <section id="empty-state" class="empty-state">
+        <div class="empty-art" aria-hidden="true">
+          <div class="art-coordinate">33°52' S<br>151°12' E</div>
+          <div class="art-sun"></div>
+          <div class="art-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="art-caption">ARRAY STUDY / 001</div>
+        </div>
+        <div class="empty-copy"><span class="empty-index">AWAITING INPUT <i></i></span><h2>Start with a<br>site image.</h2><p>Upload an aerial image or capture a map location to detect panel geometry, group array orientations and model a first-pass energy scenario.</p><div class="empty-spec"><span>01 <b>DETECT</b></span><span>02 <b>CLASSIFY</b></span><span>03 <b>ESTIMATE</b></span></div></div>
+      </section>
+
+      <section id="results" class="results" hidden>
+        <div id="warning-banner" class="warning-banner" hidden></div>
+        <div class="metric-strip">
+          <article class="metric"><span class="metric-label">PANELS DETECTED</span><strong id="metric-panels">—</strong><small>segmented modules</small></article>
+          <article class="metric"><span class="metric-label">LAYOUTS FOUND</span><strong id="metric-groups">—</strong><small>orientation clusters</small></article>
+          <article class="metric"><span class="metric-label">AZIMUTH MAE</span><strong id="metric-mae">—</strong><small id="metric-reference">set reference to compare</small></article>
+          <article class="metric metric-energy"><span class="metric-label">MODELED ANNUAL</span><strong id="metric-energy">—</strong><small>kWh · scenario estimate</small></article>
+        </div>
+
+        <div class="analysis-grid">
+          <section class="image-panel">
+            <div class="panel-heading"><div><span class="section-label">DETECTION OVERLAY</span><h2>Site image</h2></div><a id="overlay-open" href="#" target="_blank" rel="noreferrer">Open image ↗</a></div>
+            <div class="image-frame"><img id="overlay-image" alt="Solar panel segmentation overlay"><div id="image-placeholder" class="image-placeholder">IMAGE PROCESSING</div></div>
+            <div class="image-legend"><span><i class="legend-panel"></i>Panel segmentation</span><span><i class="legend-angle"></i>Estimated direction</span><span id="image-dimensions"></span></div>
+          </section>
+          <section class="compass-panel">
+            <div class="panel-heading"><div><span class="section-label">ARRAY DISTRIBUTION</span><h2>Azimuth compass</h2></div><span class="north-up">N ↑</span></div>
+            <div class="compass-wrap"><canvas id="compass" width="440" height="440" aria-label="Polar chart of orientation groups"></canvas><div id="compass-empty" class="chart-empty" hidden>Mask azimuths are not available.</div></div>
+            <div id="compass-legend" class="compass-legend"></div>
+          </section>
+        </div>
+
+        <section class="orientation-section">
+          <div class="section-heading"><div><span class="section-label">LAYOUT CLASSIFICATION</span><h2>Orientation groups <span id="group-count-label"></span></h2></div><p>Panels are grouped by circular azimuth distance. Adjust tolerance and rerun to change the clustering.</p></div>
+          <div id="group-list" class="group-list"></div>
+        </section>
+
+        <section class="energy-section">
+          <div class="energy-intro"><span class="section-label">YIELD SCENARIO</span><h2>Energy potential</h2><p>Directional screening estimate using the assumptions at left. Not a bankable yield study.</p></div>
+          <div class="energy-breakdown" id="energy-breakdown"></div>
+          <div class="energy-total"><span>TOTAL / YEAR</span><strong id="energy-total">—</strong><small id="energy-capacity">—</small></div>
+        </section>
+
+        <section class="raw-section">
+          <div class="section-heading raw-heading"><div><span class="section-label">MEASUREMENT REGISTER</span><h2>Panel-level raw data <span id="row-count-label"></span></h2></div><div class="table-actions"><input class="text-input table-search" id="table-search" type="search" placeholder="Filter group or angle"><button id="csv-download" class="outline-button" type="button">Export CSV <span>↓</span></button></div></div>
+          <div class="table-scroll"><table><thead><tr><th>Panel</th><th>Layout</th><th>Azimuth °</th><th>Error °</th><th>Confidence</th><th>Center X</th><th>Center Y</th><th>Size W × H</th></tr></thead><tbody id="panel-rows"></tbody></table></div>
+          <div class="table-foot" id="table-foot"></div>
+        </section>
+        <footer class="disclaimer">Azimuths assume a north-up image. Energy output uses an editable cosine-based orientation penalty and user-supplied specific yield; verify with site survey, tilt, shading and weather data before making investment decisions.</footer>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
